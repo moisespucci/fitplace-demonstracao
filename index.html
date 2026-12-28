@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fit Place Academia | Jardim Francano, Franca - SP</title>
+  <meta name="description" content="Fit Place Academia no Jardim Francano, Franca - SP. Musculação, acompanhamento, planos e aula experimental gratuita." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Barlow Condensed', 'system-ui', 'sans-serif'],
+            serif: ['Instrument Serif', 'Georgia', 'serif'],
+          },
+          colors: {
+            fp: {
+              paper: '#F5F2EC',
+              card: '#FFFFFF',
+              ink: '#1A1B1A',
+              muted: '#5A5E5B',
+              red: '#C81E1E',
+              redDark: '#991414',
+              line: '#DDD7CC',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-fp-paper text-fp-ink antialiased selection:bg-fp-red selection:text-white">
+
+  <!-- Faixa Superior -->
+  <div class="bg-fp-ink text-fp-paper text-xs py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <span class="font-serif italic text-sm tracking-wide text-stone-200">Para quem busca saúde e bem-estar</span>
+      <span class="uppercase tracking-widest text-[10px] text-stone-400">Jardim Francano · Franca - SP</span>
+    </div>
+  </div>
+
+  <!-- Header + Logotipo Oficial -->
+  <header class="sticky top-0 z-40 bg-fp-paper/95 backdrop-blur border-b border-fp-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="#topo" class="flex items-center gap-3" aria-label="Fit Place Academia">
+        <!-- SVG fiel ao logo enviado -->
+        <svg class="h-12 w-auto" viewBox="0 0 260 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="6" width="58" height="42" fill="#B91C1C"/>
+          <rect x="2" y="6" width="58" height="42" fill="url(#fpGrad)" opacity="0.55"/>
+          <defs>
+            <linearGradient id="fpGrad" x1="2" y1="6" x2="60" y2="48" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#EF4444"/>
+              <stop offset="100%" stop-color="#450A0A"/>
+            </linearGradient>
+          </defs>
+          <text x="11" y="40" fill="#FFFFFF" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="36">fit</text>
+          <text x="65" y="46" fill="#1A1B1A" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="44" letter-spacing="1">PLACE</text>
+          <text x="6" y="62" fill="#1A1B1A" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" letter-spacing="6.2">ACADEMIA</text>
+        </svg>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-fp-muted">
+        <a href="#estrutura" class="hover:text-fp-ink transition">Estrutura</a>
+        <a href="#objetivos" class="hover:text-fp-ink transition">Objetivos</a>
+        <a href="#planos" class="hover:text-fp-ink transition">Planos</a>
+        <a href="#agendar" class="hover:text-fp-ink transition">Localização</a>
+      </nav>
+
+      <a href="#agendar" class="px-4 py-2.5 rounded bg-fp-red hover:bg-fp-redDark text-white text-xs sm:text-sm font-bold uppercase tracking-wider transition">
+        Aula Grátis
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Assimétrico -->
+  <section id="topo" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-6 space-y-5">
+      <p class="font-serif italic text-xl text-fp-red">Para quem busca saúde e bem-estar</p>
+      <h1 class="font-display uppercase text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-[0.94] tracking-tight text-fp-ink">
+        Seu treino em Franca começa no <span class="text-fp-red underline decoration-fp-line underline-offset-8">Jardim Francano.</span>
+      </h1>
+      <p class="text-fp-muted text-base sm:text-lg max-w-xl leading-relaxed">
+        Musculação, peso livre e acompanhamento próximo para quem quer constância de verdade — sem fila de curiosos nem enrolação na matrícula.
+      </p>
+
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a href="#agendar" class="px-6 py-3.5 rounded bg-fp-red hover:bg-fp-redDark text-white font-bold text-sm uppercase tracking-wider transition">
+          Agendar Aula Experimental
+        </a>
+        <a href="#planos" class="px-6 py-3.5 rounded border border-fp-ink text-fp-ink hover:bg-fp-ink hover:text-white font-semibold text-sm transition">
+          Ver Planos
+        </a>
+      </div>
+
+      <div class="pt-4 border-t border-fp-line flex flex-wrap gap-x-6 gap-y-2 text-xs font-semibold text-fp-muted">
+        <span>✓ Avaliação inicial</span>
+        <span>✓ Ambiente climatizado</span>
+        <span>✓ Jardim Francano · Franca/SP</span>
+      </div>
+    </div>
+
+    <!-- Mídia Principal (troque o src pela sua imagem de stock local na pasta) -->
+    <div class="lg:col-span-6 relative">
+      <div class="rounded-2xl overflow-hidden border border-fp-line bg-fp-ink shadow-lg">
+        <img
+          src="assets/halteres-stock.jpg"
+          alt="Mão segurando halter na sala de musculação da Fit Place Academia"
+          class="w-full h-[380px] sm:h-[460px] object-cover object-center"
+        />
+      </div>
+      <div class="mt-3 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-5 bg-white border border-fp-line rounded-xl px-5 py-3.5 shadow-md max-w-xs">
+        <p class="font-display uppercase font-bold text-lg text-fp-ink leading-none">Treino com propósito</p>
+        <p class="text-xs text-fp-muted mt-1">Foco em técnica, postura e evolução contínua.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Estrutura (Assimétrica: foto ampla + lista editorial) -->
+  <section id="estrutura" class="border-y border-fp-line bg-white py-16 lg:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-fp-red">A Estrutura</span>
+        <h2 class="font-display uppercase text-4xl sm:text-5xl font-extrabold text-fp-ink leading-none">
+          Salão pensado para render
+        </h2>
+        <div class="rounded-xl overflow-hidden border border-fp-line">
+          <img
+            src="assets/salao-aparelhos.jpg"
+            alt="Área de musculação e aparelhos da academia"
+            class="w-full h-72 sm:h-96 object-cover"
+          />
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 divide-y divide-fp-line border-t border-b border-fp-line lg:mt-16">
+        <div class="py-5">
+          <span class="text-xs font-bold text-fp-red">01</span>
+          <h3 class="font-display uppercase text-2xl font-bold text-fp-ink">Musculação &amp; Peso Livre</h3>
+          <p class="text-sm text-fp-muted mt-1">Aparelhos articulados, racks e área de carga para montar treinos completos.</p>
+        </div>
+        <div class="py-5">
+          <span class="text-xs font-bold text-fp-red">02</span>
+          <h3 class="font-display uppercase text-2xl font-bold text-fp-ink">Professores na Sala</h3>
+          <p class="text-sm text-fp-muted mt-1">Orientação prática para quem está recomeçando ou ajustando cargas.</p>
+        </div>
+        <div class="py-5">
+          <span class="text-xs font-bold text-fp-red">03</span>
+          <h3 class="font-display uppercase text-2xl font-bold text-fp-ink">Ritmo de Bairro Forte</h3>
+          <p class="text-sm text-fp-muted mt-1">Acesso rápido no Jardim Francano sem perder horas no trânsito.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Objetivos (Faixa em 2 blocos + destaque lateral) -->
+  <section id="objetivos" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <div class="mb-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-fp-red">Para Quem É</span>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl font-extrabold text-fp-ink">Qual é o seu objetivo hoje?</h2>
+    </div>
+
+    <div class="grid md:grid-cols-12 gap-5">
+      <div class="md:col-span-7 bg-white border border-fp-line rounded-xl p-6">
+        <h3 class="font-display uppercase text-2xl font-bold text-fp-ink">Hipertrofia, Força e Definição</h3>
+        <p class="text-sm text-fp-muted mt-2">Progressão de carga com base sólida em exercícios compostos e acessórios.</p>
+      </div>
+      <div class="md:col-span-5 bg-fp-ink text-white rounded-xl p-6">
+        <h3 class="font-display uppercase text-2xl font-bold text-fp-paper">Saúde, Peso e Disposição</h3>
+        <p class="text-sm text-stone-300 mt-2">Rotina sustentável para melhorar condicionamento, sono e energia no dia a dia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Planos (Destaque em faixa comparativa limpa) -->
+  <section id="planos" class="max-w-6xl mx-auto px-4 sm:px-6 pb-16 lg:pb-20">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-fp-red">Planos</span>
+        <h2 class="font-display uppercase text-4xl sm:text-5xl font-extrabold text-fp-ink">Escolha seu ritmo</h2>
+      </div>
+      <p class="text-xs text-fp-muted">Valores e condições confirmados direto na recepção via WhatsApp.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-5 items-stretch">
+      <div class="bg-white border border-fp-line rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-fp-muted">Mensal</p>
+          <h3 class="font-display uppercase text-3xl font-extrabold text-fp-ink mt-1">Flexibilidade</h3>
+          <p class="text-sm text-fp-muted mt-2">Ideal para testar a rotina ou encaixar fases curtas de treino.</p>
+        </div>
+        <a href="#agendar" data-plano="Plano Mensal" class="plano-btn mt-6 inline-flex justify-center py-3 rounded border border-fp-ink font-bold text-sm hover:bg-fp-ink hover:text-white transition">
+          Consultar Mensal
+        </a>
+      </div>
+
+      <div class="bg-fp-ink text-white border-2 border-fp-red rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 rounded bg-fp-red text-[11px] font-bold uppercase tracking-wider">Mais Escolhido</span>
+          <h3 class="font-display uppercase text-3xl font-extrabold mt-2">Semestral</h3>
+          <p class="text-sm text-stone-300 mt-2">Equilíbrio entre custo por mês e tempo real para ver resultado.</p>
+        </div>
+        <a href="#agendar" data-plano="Plano Semestral" class="plano-btn mt-6 inline-flex justify-center py-3 rounded bg-fp-red hover:bg-fp-redDark font-bold text-sm transition">
+          Consultar Semestral
+        </a>
+      </div>
+
+      <div class="bg-white border border-fp-line rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-fp-muted">Anual</p>
+          <h3 class="font-display uppercase text-3xl font-extrabold text-fp-ink mt-1">Compromisso</h3>
+          <p class="text-sm text-fp-muted mt-2">Menor ticket mensal para quem já tratou o treino como hábito fixo.</p>
+        </div>
+        <a href="#agendar" data-plano="Plano Anual" class="plano-btn mt-6 inline-flex justify-center py-3 rounded border border-fp-ink font-bold text-sm hover:bg-fp-ink hover:text-white transition">
+          Consultar Anual
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agendamento / WhatsApp -->
+  <section id="agendar" class="bg-white border-t border-fp-line py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-8 items-center">
+      <div class="space-y-3">
+        <span class="text-xs font-bold uppercase tracking-widest text-fp-red">Jardim Francano · Franca - SP</span>
+        <h2 class="font-display uppercase text-4xl font-extrabold text-fp-ink leading-none">Agende sua visita</h2>
+        <p class="text-sm text-fp-muted">
+          Preencha seu nome e o objetivo para abrir o WhatsApp da academia já com a mensagem pronta.
+        </p>
+      </div>
+
+      <form id="fitForm" class="bg-fp-paper border border-fp-line rounded-xl p-6 space-y-4">
+        <input id="fitNome" type="text" required placeholder="Seu nome" class="w-full px-3.5 py-2.5 rounded bg-white border border-fp-line text-sm" />
+        <select id="fitInteresse" class="w-full px-3.5 py-2.5 rounded bg-white border border-fp-line text-sm">
+          <option value="Aula experimental gratuita">Aula experimental gratuita</option>
+          <option value="Plano Mensal">Plano Mensal</option>
+          <option value="Plano Semestral">Plano Semestral</option>
+          <option value="Plano Anual">Plano Anual</option>
+        </select>
+        <button type="submit" class="w-full py-3.5 rounded bg-fp-red hover:bg-fp-redDark text-white font-bold text-sm uppercase tracking-wider transition cursor-pointer">
+          Chamar no WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-fp-ink text-stone-400 py-8 px-4 text-xs">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <span class="text-white font-bold uppercase tracking-wider">Fit Place Academia · Franca - SP</span>
+      <span>Substitua o número do WhatsApp no script antes de publicar</span>
+    </div>
+  </footer>
+
+  <script>
+    // Troque pelo WhatsApp oficial da Fit Place antes de mandar para o cliente
+    const FIT_PHONE = '5516999999999';
+
+    document.querySelectorAll('.plano-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const select = document.getElementById('fitInteresse');
+        if (select && btn.dataset.plano) select.value = btn.dataset.plano;
+      });
+    });
+
+    document.getElementById('fitForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nome = document.getElementById('fitNome').value.trim();
+      const interesse = document.getElementById('fitInteresse').value;
+      const msg = `Olá, Fit Place! Sou ${nome} (Jardim Francano, Franca/SP). Tenho interesse em: ${interesse}.`;
+      window.open(`https://wa.me/${FIT_PHONE}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
